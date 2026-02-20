@@ -1,0 +1,352 @@
+[
+  {
+    "rule_id": "R-001",
+    "rule_name": "Access to organization shall be granted...",
+    "source_section": "4.1. Business Requirement for Access Control",
+    "entity": "GENERIC",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Access to organization shall be granted on need basis based on business and security requirements."
+  },
+  {
+    "rule_id": "R-002",
+    "rule_name": "This policy shall be reviewed annually....",
+    "source_section": "4.1. Business Requirement for Access Control",
+    "entity": "GENERIC",
+    "operator": "REVIEW",
+    "evaluation_mode": "TEMPORAL",
+    "severity": "MEDIUM",
+    "original_text": "This policy shall be reviewed annually."
+  },
+  {
+    "rule_id": "R-003",
+    "rule_name": "Users shall only be provided with...",
+    "source_section": "4.1. Business Requirement for Access Control",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Users shall only be provided with access to the services that they have been specifically authorized to use."
+  },
+  {
+    "rule_id": "R-004",
+    "rule_name": "There shall be a formal user...",
+    "source_section": "4.2. User Access Management",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "There shall be a formal user registration and de-registration procedure in place for granting and revoking access to all information system."
+  },
+  {
+    "rule_id": "R-005",
+    "rule_name": "There shall be a formal user...",
+    "source_section": "4.2. User Access Management",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "There shall be a formal user access provisioning process implemented to assign or revoke access rights for all user types to all systems and services."
+  },
+  {
+    "rule_id": "R-006",
+    "rule_name": "The allocation and use of privileges...",
+    "source_section": "4.2. User Access Management",
+    "entity": "GENERIC",
+    "operator": "RESTRICT",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "The allocation and use of privileges shall be restricted and controlled."
+  },
+  {
+    "rule_id": "R-007",
+    "rule_name": "The allocation of secret authentication information...",
+    "source_section": "4.2. User Access Management",
+    "entity": "HR",
+    "operator": "CONTROL",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "The allocation of secret authentication information shall be controlled through a formal management process."
+  },
+  {
+    "rule_id": "R-008",
+    "rule_name": "Management shall review users access rights...",
+    "source_section": "4.2. User Access Management",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Management shall review users access rights at regular intervals using a formal process."
+  },
+  {
+    "rule_id": "R-009",
+    "rule_name": "The access rights of all employees...",
+    "source_section": "4.2. User Access Management",
+    "entity": "USER",
+    "operator": "REMOVE_ACCESS",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "The access rights of all employees and external party users to information and information processing facilities shall be removed upon termination of their employment, contract or agreement, or adjusted upon change through a formal process."
+  },
+  {
+    "rule_id": "R-010",
+    "rule_name": "Users shall be required to follow...",
+    "source_section": "4.3. User Responsibilities",
+    "entity": "USER",
+    "operator": "REQUIRE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Users shall be required to follow good security practices in the selection and use of secret authentication information."
+  },
+  {
+    "rule_id": "R-011",
+    "rule_name": "Access to information and application system...",
+    "source_section": "4.4. System and Application Access Control",
+    "entity": "USER",
+    "operator": "RESTRICT",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Access to information and application system functions by users and support personnel shall be restricted in accordance with the defined access control policy."
+  },
+  {
+    "rule_id": "R-012",
+    "rule_name": "Access to operating systems shall be...",
+    "source_section": "4.4. System and Application Access Control",
+    "entity": "SYSTEM",
+    "operator": "CONTROL",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Access to operating systems shall be controlled by a secure log-on procedure."
+  },
+  {
+    "rule_id": "R-013",
+    "rule_name": "The allocation of passwords shall be...",
+    "source_section": "4.4. System and Application Access Control",
+    "entity": "HR",
+    "operator": "CONTROL",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "The allocation of passwords shall be controlled through a formal management process."
+  },
+  {
+    "rule_id": "R-014",
+    "rule_name": "The use of utility programs that...",
+    "source_section": "4.4. System and Application Access Control",
+    "entity": "SYSTEM",
+    "operator": "RESTRICT",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "The use of utility programs that might be capable of overriding system and application controls shall be restricted and tightly controlled."
+  },
+  {
+    "rule_id": "R-015",
+    "rule_name": "Access to program source code shall...",
+    "source_section": "4.4. System and Application Access Control",
+    "entity": "GENERIC",
+    "operator": "RESTRICT",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Access to program source code shall be restricted."
+  },
+  {
+    "rule_id": "R-016",
+    "rule_name": "Organization, for the purposes of Access...",
+    "source_section": "5.1.1. Access Control Policy",
+    "entity": "SYSTEM",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Organization, for the purposes of Access control shall ensure Inclusion of Security requirement of individual business application Identification of all information related to the business application Policies for information dissemination and authorization, e.g. the need to know principle and security levels and classification of information Consistency between the access control and information classification policies of different systems and networks Availability and awareness of relevant legislation and any contractual obligations regarding protection of access to data or services."
+  },
+  {
+    "rule_id": "R-017",
+    "rule_name": "Network address translation at the firewall...",
+    "source_section": "5.1.2. Access to Networks and Network Services",
+    "entity": "SYSTEM",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Network address translation at the firewall shall be activated to hide internal systems."
+  },
+  {
+    "rule_id": "R-018",
+    "rule_name": "All Incoming and outgoing e-mail must...",
+    "source_section": "5.1.2. Access to Networks and Network Services",
+    "entity": "SYSTEM",
+    "operator": "SCAN",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "All Incoming and outgoing e-mail must be scanned for virus infiltration. The System Administrator will install Anti-virus software on E-mail server, and on every desktop."
+  },
+  {
+    "rule_id": "R-019",
+    "rule_name": "A request for access to the...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "ADMIN",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "A request for access to the iSec s computer systems must first be submitted to the IT administrator for approval. Applications for access must only be submitted if approval has been gained from HR manager."
+  },
+  {
+    "rule_id": "R-020",
+    "rule_name": "All users shall have unique user...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "All users shall have unique user ids which will be allocated on request."
+  },
+  {
+    "rule_id": "R-021",
+    "rule_name": "All users shall be required to...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "USER",
+    "operator": "REQUIRE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "All users shall be required to sign statement indicating that they understand the conditions of access."
+  },
+  {
+    "rule_id": "R-022",
+    "rule_name": "IT administrator shall maintain a formal...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "ADMIN",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "IT administrator shall maintain a formal record of all people registered to use the service."
+  },
+  {
+    "rule_id": "R-023",
+    "rule_name": "When an employee leaves the iSec,...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "EMPLOYEE",
+    "operator": "SUSPENDED",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "When an employee leaves the iSec, their access to computer systems and data must be suspended at the close of business on the employees last working day. It is the responsibility of the HR manager to request the suspension of the access rights to IT administrator."
+  },
+  {
+    "rule_id": "R-024",
+    "rule_name": "HR and IT administrator shall check...",
+    "source_section": "5.2.1. User Registration and De-Registration",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "TEMPORAL",
+    "severity": "MEDIUM",
+    "original_text": "HR and IT administrator shall check for, and remove, redundant user ids and accounts once every month."
+  },
+  {
+    "rule_id": "R-025",
+    "rule_name": "IT administrator shall maintain a formal...",
+    "source_section": "5.2.2. User Access Provisioning",
+    "entity": "ADMIN",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "IT administrator shall maintain a formal record of all people registered to use the service."
+  },
+  {
+    "rule_id": "R-026",
+    "rule_name": "For that purpose a formal user...",
+    "source_section": "5.2.2. User Access Provisioning",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "For that purpose a formal user access provisioning process shall be implemented to assign or revoke access rights for all user types to all systems and services."
+  },
+  {
+    "rule_id": "R-027",
+    "rule_name": "The allocation of secret authentication information...",
+    "source_section": "5.2.4. Management of Secret Authentication Information of Users",
+    "entity": "USER",
+    "operator": "CONTROL",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "The allocation of secret authentication information shall be controlled through a formal Users shall avoid keeping a paper record of passwords."
+  },
+  {
+    "rule_id": "R-028",
+    "rule_name": "Users access rights shall be reviewed...",
+    "source_section": "5.2.5. Review of User Access Rights",
+    "entity": "USER",
+    "operator": "REVIEW",
+    "evaluation_mode": "TEMPORAL",
+    "severity": "MEDIUM",
+    "original_text": "Users access rights shall be reviewed once every quarter by the IT head along with IT administrator."
+  },
+  {
+    "rule_id": "R-029",
+    "rule_name": "Authorization for special privileged access rights...",
+    "source_section": "5.2.5. Review of User Access Rights",
+    "entity": "GENERIC",
+    "operator": "REVIEW",
+    "evaluation_mode": "TEMPORAL",
+    "severity": "HIGH",
+    "original_text": "Authorization for special privileged access rights shall be reviewed once every month."
+  },
+  {
+    "rule_id": "R-030",
+    "rule_name": "The access rights of all employees...",
+    "source_section": "5.2.6. Removal or Adjustment of Access Rights",
+    "entity": "USER",
+    "operator": "REMOVE_ACCESS",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "The access rights of all employees and external party users to information and information processing facilities shall be removed upon termination of their employment, contract or agreement, or adjusted upon change."
+  },
+  {
+    "rule_id": "R-031",
+    "rule_name": "Employees of iSec shall be required...",
+    "source_section": "5.3.1. Use of Secret Authentication Information",
+    "entity": "USER",
+    "operator": "REQUIRE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "Employees of iSec shall be required to follow the organizations practices in the use of secret Users shall avoid keeping a paper record of secret authentication information like passwords."
+  },
+  {
+    "rule_id": "R-032",
+    "rule_name": "Following options must be configured in...",
+    "source_section": "5.4.1. Information Access Restriction",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "MEDIUM",
+    "original_text": "Following options must be configured in the User Rights section of the local policy."
+  },
+  {
+    "rule_id": "R-033",
+    "rule_name": "Enforce Password History Enabled (recommended value...",
+    "source_section": "5.4.2. Password Management System",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "Enforce Password History Enabled (recommended value is 3) Maximum Password Age Enabled (recommended value is 60 days) Minimum Password Age Enabled (recommended value is 1day) Passwords Must Meet Complexity Requirements Enabled Store Password Using Reversible Encryption Disabled The operating system must enforce the use of strong passwords on the users."
+  },
+  {
+    "rule_id": "R-034",
+    "rule_name": "Following options shall be adopted for...",
+    "source_section": "5.4.2. Password Management System",
+    "entity": "GENERIC",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "Following options shall be adopted for integrity of password: a) Never write passwords down."
+  },
+  {
+    "rule_id": "R-035",
+    "rule_name": "When a new account for a...",
+    "source_section": "5.4.2. Password Management System",
+    "entity": "USER",
+    "operator": "ENFORCE",
+    "evaluation_mode": "PER_RECORD",
+    "severity": "HIGH",
+    "original_text": "When a new account for a user is created, the option Users must Change Password at Next Logon option is to be selected."
+  }
+]
