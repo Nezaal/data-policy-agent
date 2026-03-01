@@ -1,9 +1,11 @@
-import rule_
+from ..rules.rule_engine  import RuleEngine
+
+
 
 
 if __name__ == "__main__":
     import json
-    from rule_models import Rule
+    from ..rules.rule_models import Rule
 
     with open("../detection/rules.json") as f:
         rule_data = json.load(f)

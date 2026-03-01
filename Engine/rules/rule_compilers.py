@@ -28,15 +28,8 @@ class PythonRuleCompiler(BaseRuleCompiler):
             )
 
         raise ValueError("Unsupported operator")
-    def _generate_code(self, rule):
-        if rule.operator == "ENFORCE":
-            return (
-                "if not record.get('access_reason'):\n"
-                "    return False\n"
-                "return True"
-            )
+    
 
-        raise ValueError("Unsupported operator")
     def _generate_explanation(self, rule):
         return (
             "Access must be granted only when a valid business "
@@ -99,23 +92,7 @@ class HybridRuleCompiler(BaseRuleCompiler):
                 "validated using Python logic."
             )
         }
-class RuleEngine:
 
-    def __init__(self):
-        self.python = PythonRuleCompiler()
-        self.mongo = MongoRuleCompiler()
-        self.hybrid = HybridRuleCompiler()
-    def compile_rule(self, rule):
-        if rule.evaluation_mode == "PER_RECORD":
-            return self.python.compile(rule)
-
-        if rule.evaluation_mode == "BATCH":
-            return self.mongo.compile(rule)
-
-        if rule.evaluation_mode == "HYBRID":
-            return self.hybrid.compile(rule)
-
-        raise ValueError("Unknown evaluation mode")
 
 
 import json
