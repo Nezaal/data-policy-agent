@@ -1,4 +1,5 @@
 # pip freeeze 
 # to download the requirements 
 
-#  pip freeze -r requirements.txt
+#  pip freeze -r requirem
+
